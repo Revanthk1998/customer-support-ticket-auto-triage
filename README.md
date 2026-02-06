@@ -46,8 +46,9 @@ python -m model.train_model
 5) Run API Server
 python -m uvicorn api.main:app --port 8001
 
-Open Swagger UI:
+Open Swagger UI locally after running the API:
 http://127.0.0.1:8001/docs
+
 
 ## 🔮 API Usage
 
