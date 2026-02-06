@@ -1,0 +1,11 @@
+Ticket_ID,Subject,Description,Category,Priority
+1,App crashes,App crashes on login,Bug Report,High
+2,Add dark mode,Please add dark theme,Feature Request,Low
+3,Payment failed,Unable to pay subscription,Billing Inquiry,High
+4,Reset password,Cannot reset password,Account Management,Medium
+5,Error 500 on dashboard,Server error appears,Technical Issue,High
+6,Need export feature,Export data to CSV,Feature Request,Medium
+7,Charged twice,Billed two times,Billing Inquiry,High
+8,Cannot login,Login not working,Technical Issue,High
+9,Update email,Want to change email,Account Management,Low
+10,UI bug on mobile,Button not clickable,Bug Report,Medium
